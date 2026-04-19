@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "login": "Anmelden",
+    "signup": "Kostenlose Testversion"
+  },
+  "hero": {
+    "badge": "Echtzeit-Überwachung",
+    "title_1": "Schützen Sie Ihr Unternehmen",
+    "title_2": "bevor Hacker",
+    "title_3": "es für Sie tun",
+    "subtitle": "CyberGuard überwacht Ihre Domains kontinuierlich, erkennt Schwachstellen und warnt Sie, bevor Cyberkriminelle sie ausnutzen.",
+    "cta_primary": "Meine Website kostenlos scannen",
+    "cta_secondary": "So funktioniert es",
+    "stat_sites": "Geschützte Websites",
+    "stat_uptime": "Verfügbarkeit",
+    "stat_detection": "Durchschnittliche Erkennungszeit",
+    "stat_satisfaction": "Kundenzufriedenheit"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "new_scan": "Neuer Scan",
+    "alerts": "Warnungen",
+    "reports": "PDF-Berichte",
+    "billing": "Abrechnung",
+    "settings": "Einstellungen",
+    "status": "System aktiv",
+    "logout": "Abmelden"
+  },
+  "dashboard": {
+    "title": "Sicherheits-Dashboard",
+    "subtitle": "Übersicht Ihrer überwachten Domains",
+    "add_domain": "Neue Domain",
+    "stat_domains": "Aktive Domains",
+    "stat_score": "Durchschnittlicher Score",
+    "stat_critical": "Kritisch",
+    "stat_alerts": "Warnungen",
+    "last_scan": "Gescannt vor",
+    "minutes_ago": "Min.",
+    "hours_ago": "Std."
+  },
+  "scan": {
+    "title": "Neuer Scan",
+    "subtitle": "Analysieren Sie jede Domain",
+    "placeholder": "beispiel.de oder https://beispiel.de",
+    "button": "Scannen",
+    "scanning": "Analysiere...",
+    "step_dns": "DNS-Auflösung",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP-Header",
+    "step_dns_sec": "DNS-Sicherheit",
+    "step_ports": "Ports",
+    "step_cookies": "Cookies",
+    "step_ai": "KI-Analyse",
+    "complete": "Analyse abgeschlossen"
+  },
+  "checks": {
+    "ssl": "SSL/TLS-Zertifikat",
+    "hsts": "HSTS-Header",
+    "csp": "Content Security Policy",
+    "spf": "E-Mail-Auth SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "Offene Ports",
+    "cookies": "Cookie-Sicherheit",
+    "status_ok": "Sicher",
+    "status_warn": "Warnung",
+    "status_fail": "Kritisch"
+  },
+  "alerts": {
+    "title": "Warnzentrale",
+    "clear_all": "Alles löschen",
+    "no_alerts": "Keine Warnungen",
+    "no_alerts_sub": "Alle Ihre Domains sind sicher",
+    "severity_critical": "KRITISCH",
+    "severity_warning": "WARNUNG"
+  },
+  "reports": {
+    "title": "PDF-Berichte",
+    "export": "PDF exportieren",
+    "generated": "Erstellt am",
+    "confidential": "Vertraulicher Bericht",
+    "score_global": "Gesamtpunktzahl",
+    "checks_ok": "Prüfungen OK",
+    "warnings": "Warnungen",
+    "criticals": "Kritisch",
+    "recommendation": "Allgemeine Empfehlung"
+  },
+  "pricing": {
+    "title": "Einfach, transparent, keine Überraschungen",
+    "monthly": "Monatlich",
+    "annual": "Jährlich",
+    "save": "−20%",
+    "most_popular": "Am beliebtesten",
+    "per_month": "/Monat",
+    "billed_monthly": "Monatliche Abrechnung",
+    "billed_annual": "Jährliche Abrechnung",
+    "cta_start": "Loslegen",
+    "cta_pro": "Mit Pro starten",
+    "cta_enterprise": "Kontakt aufnehmen"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "name": "Vollständiger Name",
+    "cta": "Zum Dashboard",
+    "google": "Mit Google fortfahren",
+    "demo_hint": "Demo: Beliebige E-Mail eingeben"
+  },
+  "ai": {
+    "badge": "KI",
+    "title": "Expertenanalyse & Empfehlungen",
+    "loading": "KI-Analyse wird erstellt..."
+  },
+  "settings": {
+    "language": "Sprache",
+    "language_sub": "Wählen Sie Ihre Anzeigesprache",
+    "save": "Speichern",
+    "saved": "Gespeichert ✓"
+  },
+  "landing": {
+    "problem_title": "Das Problem",
+    "how_title": "So funktioniert es",
+    "testimonials_title": "Was unsere Kunden sagen",
+    "cta_title": "Ist Ihre Website wirklich sicher?",
+    "no_install": "Keine Installation erforderlich",
+    "results_60s": "Ergebnisse in 60 Sekunden",
+    "free_trial": "14 Tage kostenlos testen",
+    "no_commitment": "Ohne Verpflichtung"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "login": "Login",
+    "signup": "Free Trial"
+  },
+  "hero": {
+    "badge": "Real-time Monitoring",
+    "title_1": "Protect your business",
+    "title_2": "before hackers",
+    "title_3": "do it for you",
+    "subtitle": "CyberGuard continuously monitors your domains, detects vulnerabilities and alerts you before cybercriminals exploit them.",
+    "cta_primary": "Scan my site for free",
+    "cta_secondary": "See how it works",
+    "stat_sites": "Protected sites",
+    "stat_uptime": "Uptime",
+    "stat_detection": "Average detection time",
+    "stat_satisfaction": "Customer satisfaction"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "new_scan": "New Scan",
+    "alerts": "Alerts",
+    "reports": "PDF Reports",
+    "billing": "Billing",
+    "settings": "Settings",
+    "status": "System active",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "title": "Security Dashboard",
+    "subtitle": "Overview of your monitored domains",
+    "add_domain": "New domain",
+    "stat_domains": "Active domains",
+    "stat_score": "Average score",
+    "stat_critical": "Critical",
+    "stat_alerts": "Alerts",
+    "last_scan": "Scanned",
+    "minutes_ago": "min ago",
+    "hours_ago": "h ago"
+  },
+  "scan": {
+    "title": "New Scan",
+    "subtitle": "Analyze any domain",
+    "placeholder": "example.com or https://example.com",
+    "button": "Scan",
+    "scanning": "Analyzing...",
+    "step_dns": "DNS Resolution",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP Headers",
+    "step_dns_sec": "DNS Security",
+    "step_ports": "Ports",
+    "step_cookies": "Cookies",
+    "step_ai": "AI Analysis",
+    "complete": "Analysis complete"
+  },
+  "checks": {
+    "ssl": "SSL/TLS Certificate",
+    "hsts": "HSTS Header",
+    "csp": "Content Security Policy",
+    "spf": "Email Auth SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "Exposed ports",
+    "cookies": "Cookies Security",
+    "status_ok": "Secure",
+    "status_warn": "Warning",
+    "status_fail": "Critical"
+  },
+  "alerts": {
+    "title": "Alert Center",
+    "clear_all": "Clear all",
+    "no_alerts": "No alerts",
+    "no_alerts_sub": "All your domains are secure",
+    "severity_critical": "CRITICAL",
+    "severity_warning": "WARNING"
+  },
+  "reports": {
+    "title": "PDF Reports",
+    "export": "Export PDF",
+    "generated": "Generated on",
+    "confidential": "Confidential report",
+    "score_global": "Global Score",
+    "checks_ok": "Checks OK",
+    "warnings": "Warnings",
+    "criticals": "Critical",
+    "recommendation": "General recommendation"
+  },
+  "pricing": {
+    "title": "Simple, transparent, no surprises",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "save": "−20%",
+    "most_popular": "Most popular",
+    "per_month": "/month",
+    "billed_monthly": "Billed monthly",
+    "billed_annual": "Billed annually",
+    "cta_start": "Get started",
+    "cta_pro": "Start with Pro",
+    "cta_enterprise": "Contact us"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "cta": "Access dashboard",
+    "google": "Continue with Google",
+    "demo_hint": "Demo: enter any email"
+  },
+  "ai": {
+    "badge": "AI",
+    "title": "Expert Analysis & Recommendations",
+    "loading": "Generating AI analysis..."
+  },
+  "settings": {
+    "language": "Language",
+    "language_sub": "Choose your display language",
+    "save": "Save",
+    "saved": "Saved ✓"
+  },
+  "landing": {
+    "problem_title": "The problem",
+    "how_title": "How it works",
+    "testimonials_title": "What our customers say",
+    "cta_title": "Is your site really secure?",
+    "no_install": "No installation required",
+    "results_60s": "Results in 60 seconds",
+    "free_trial": "14-day free trial",
+    "no_commitment": "No commitment"
+  }
+}

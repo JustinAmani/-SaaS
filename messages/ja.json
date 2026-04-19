@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "機能",
+    "pricing": "料金",
+    "login": "ログイン",
+    "signup": "無料トライアル"
+  },
+  "hero": {
+    "badge": "リアルタイム監視",
+    "title_1": "ハッカーが",
+    "title_2": "悪用する前に",
+    "title_3": "ビジネスを守る",
+    "subtitle": "CyberGuardはドメインを継続的に監視し、脆弱性を検出し、サイバー犯罪者が悪用する前に警告します。",
+    "cta_primary": "無料でサイトをスキャン",
+    "cta_secondary": "仕組みを見る",
+    "stat_sites": "保護サイト数",
+    "stat_uptime": "稼働率",
+    "stat_detection": "平均検出時間",
+    "stat_satisfaction": "顧客満足度"
+  },
+  "sidebar": {
+    "dashboard": "ダッシュボード",
+    "new_scan": "新規スキャン",
+    "alerts": "アラート",
+    "reports": "PDFレポート",
+    "billing": "請求",
+    "settings": "設定",
+    "status": "システム稼働中",
+    "logout": "ログアウト"
+  },
+  "dashboard": {
+    "title": "セキュリティダッシュボード",
+    "subtitle": "監視中のドメインの概要",
+    "add_domain": "新規ドメイン",
+    "stat_domains": "アクティブドメイン",
+    "stat_score": "平均スコア",
+    "stat_critical": "重大",
+    "stat_alerts": "アラート",
+    "last_scan": "スキャン",
+    "minutes_ago": "分前",
+    "hours_ago": "時間前"
+  },
+  "scan": {
+    "title": "新規スキャン",
+    "subtitle": "任意のドメインを分析",
+    "placeholder": "example.com または https://example.com",
+    "button": "スキャン",
+    "scanning": "分析中...",
+    "step_dns": "DNS解決",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTPヘッダー",
+    "step_dns_sec": "DNSセキュリティ",
+    "step_ports": "ポート",
+    "step_cookies": "クッキー",
+    "step_ai": "AI分析",
+    "complete": "分析完了"
+  },
+  "checks": {
+    "ssl": "SSL/TLS証明書",
+    "hsts": "HSTSヘッダー",
+    "csp": "コンテンツセキュリティポリシー",
+    "spf": "メール認証SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "公開ポート",
+    "cookies": "クッキーセキュリティ",
+    "status_ok": "安全",
+    "status_warn": "警告",
+    "status_fail": "重大"
+  },
+  "alerts": {
+    "title": "アラートセンター",
+    "clear_all": "すべてクリア",
+    "no_alerts": "アラートなし",
+    "no_alerts_sub": "すべてのドメインは安全です",
+    "severity_critical": "重大",
+    "severity_warning": "警告"
+  },
+  "reports": {
+    "title": "PDFレポート",
+    "export": "PDFエクスポート",
+    "generated": "生成日",
+    "confidential": "機密レポート",
+    "score_global": "総合スコア",
+    "checks_ok": "チェックOK",
+    "warnings": "警告",
+    "criticals": "重大",
+    "recommendation": "総合推奨事項"
+  },
+  "pricing": {
+    "title": "シンプル、透明、サプライズなし",
+    "monthly": "月払い",
+    "annual": "年払い",
+    "save": "−20%",
+    "most_popular": "最も人気",
+    "per_month": "/月",
+    "billed_monthly": "月次請求",
+    "billed_annual": "年次請求",
+    "cta_start": "始める",
+    "cta_pro": "Proで始める",
+    "cta_enterprise": "お問い合わせ"
+  },
+  "auth": {
+    "login": "ログイン",
+    "signup": "新規登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "name": "氏名",
+    "cta": "ダッシュボードへ",
+    "google": "Googleで続ける",
+    "demo_hint": "デモ：任意のメールを入力"
+  },
+  "ai": {
+    "badge": "AI",
+    "title": "専門家分析と推奨事項",
+    "loading": "AI分析を生成中..."
+  },
+  "settings": {
+    "language": "言語",
+    "language_sub": "表示言語を選択してください",
+    "save": "保存",
+    "saved": "保存済み ✓"
+  },
+  "landing": {
+    "problem_title": "問題",
+    "how_title": "仕組み",
+    "testimonials_title": "お客様の声",
+    "cta_title": "あなたのサイトは本当に安全ですか？",
+    "no_install": "インストール不要",
+    "results_60s": "60秒で結果を表示",
+    "free_trial": "14日間無料トライアル",
+    "no_commitment": "コミットメント不要"
+  }
+}

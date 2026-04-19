@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "功能",
+    "pricing": "价格",
+    "login": "登录",
+    "signup": "免费试用"
+  },
+  "hero": {
+    "badge": "实时监控",
+    "title_1": "保护您的企业",
+    "title_2": "在黑客",
+    "title_3": "替您动手之前",
+    "subtitle": "CyberGuard持续监控您的域名，检测漏洞，并在网络犯罪分子利用之前向您发出警报。",
+    "cta_primary": "免费扫描我的网站",
+    "cta_secondary": "了解工作原理",
+    "stat_sites": "受保护网站",
+    "stat_uptime": "正常运行时间",
+    "stat_detection": "平均检测时间",
+    "stat_satisfaction": "客户满意度"
+  },
+  "sidebar": {
+    "dashboard": "控制台",
+    "new_scan": "新扫描",
+    "alerts": "警报",
+    "reports": "PDF报告",
+    "billing": "账单",
+    "settings": "设置",
+    "status": "系统运行中",
+    "logout": "退出登录"
+  },
+  "dashboard": {
+    "title": "安全控制台",
+    "subtitle": "您监控域名的总览",
+    "add_domain": "新建域名",
+    "stat_domains": "活跃域名",
+    "stat_score": "平均分数",
+    "stat_critical": "严重",
+    "stat_alerts": "警报",
+    "last_scan": "扫描于",
+    "minutes_ago": "分钟前",
+    "hours_ago": "小时前"
+  },
+  "scan": {
+    "title": "新扫描",
+    "subtitle": "分析任意域名",
+    "placeholder": "example.com 或 https://example.com",
+    "button": "扫描",
+    "scanning": "分析中...",
+    "step_dns": "DNS解析",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP头部",
+    "step_dns_sec": "DNS安全",
+    "step_ports": "端口",
+    "step_cookies": "Cookies",
+    "step_ai": "AI分析",
+    "complete": "分析完成"
+  },
+  "checks": {
+    "ssl": "SSL/TLS证书",
+    "hsts": "HSTS头部",
+    "csp": "内容安全策略",
+    "spf": "邮件认证SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "暴露端口",
+    "cookies": "Cookies安全",
+    "status_ok": "安全",
+    "status_warn": "警告",
+    "status_fail": "严重"
+  },
+  "alerts": {
+    "title": "警报中心",
+    "clear_all": "清除全部",
+    "no_alerts": "无警报",
+    "no_alerts_sub": "您所有域名均安全",
+    "severity_critical": "严重",
+    "severity_warning": "警告"
+  },
+  "reports": {
+    "title": "PDF报告",
+    "export": "导出PDF",
+    "generated": "生成于",
+    "confidential": "保密报告",
+    "score_global": "总体评分",
+    "checks_ok": "检查通过",
+    "warnings": "警告",
+    "criticals": "严重问题",
+    "recommendation": "总体建议"
+  },
+  "pricing": {
+    "title": "简单透明，无隐藏费用",
+    "monthly": "月付",
+    "annual": "年付",
+    "save": "−20%",
+    "most_popular": "最受欢迎",
+    "per_month": "/月",
+    "billed_monthly": "按月计费",
+    "billed_annual": "按年计费",
+    "cta_start": "开始使用",
+    "cta_pro": "开始Pro计划",
+    "cta_enterprise": "联系我们"
+  },
+  "auth": {
+    "login": "登录",
+    "signup": "注册",
+    "email": "电子邮件",
+    "password": "密码",
+    "name": "全名",
+    "cta": "进入控制台",
+    "google": "使用Google继续",
+    "demo_hint": "演示：输入任意邮箱"
+  },
+  "ai": {
+    "badge": "AI",
+    "title": "专家分析与建议",
+    "loading": "正在生成AI分析..."
+  },
+  "settings": {
+    "language": "语言",
+    "language_sub": "选择您的显示语言",
+    "save": "保存",
+    "saved": "已保存 ✓"
+  },
+  "landing": {
+    "problem_title": "问题",
+    "how_title": "工作原理",
+    "testimonials_title": "客户评价",
+    "cta_title": "您的网站真的安全吗？",
+    "no_install": "无需安装",
+    "results_60s": "60秒内获得结果",
+    "free_trial": "14天免费试用",
+    "no_commitment": "无需承诺"
+  }
+}

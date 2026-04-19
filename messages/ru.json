@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "Возможности",
+    "pricing": "Цены",
+    "login": "Войти",
+    "signup": "Бесплатный пробный период"
+  },
+  "hero": {
+    "badge": "Мониторинг в реальном времени",
+    "title_1": "Защитите свой бизнес",
+    "title_2": "прежде чем хакеры",
+    "title_3": "сделают это за вас",
+    "subtitle": "CyberGuard непрерывно отслеживает ваши домены, обнаруживает уязвимости и предупреждает вас прежде, чем злоумышленники успеют ими воспользоваться.",
+    "cta_primary": "Сканировать мой сайт бесплатно",
+    "cta_secondary": "Как это работает",
+    "stat_sites": "Защищённых сайтов",
+    "stat_uptime": "Доступность",
+    "stat_detection": "Среднее время обнаружения",
+    "stat_satisfaction": "Удовлетворённость клиентов"
+  },
+  "sidebar": {
+    "dashboard": "Панель управления",
+    "new_scan": "Новое сканирование",
+    "alerts": "Оповещения",
+    "reports": "PDF-отчёты",
+    "billing": "Оплата",
+    "settings": "Настройки",
+    "status": "Система активна",
+    "logout": "Выйти"
+  },
+  "dashboard": {
+    "title": "Панель безопасности",
+    "subtitle": "Обзор отслеживаемых доменов",
+    "add_domain": "Новый домен",
+    "stat_domains": "Активных доменов",
+    "stat_score": "Средний балл",
+    "stat_critical": "Критических",
+    "stat_alerts": "Оповещений",
+    "last_scan": "Сканирование",
+    "minutes_ago": "мин назад",
+    "hours_ago": "ч назад"
+  },
+  "scan": {
+    "title": "Новое сканирование",
+    "subtitle": "Анализируйте любой домен",
+    "placeholder": "example.com или https://example.com",
+    "button": "Сканировать",
+    "scanning": "Анализ...",
+    "step_dns": "Разрешение DNS",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP-заголовки",
+    "step_dns_sec": "Безопасность DNS",
+    "step_ports": "Порты",
+    "step_cookies": "Cookie",
+    "step_ai": "ИИ-анализ",
+    "complete": "Анализ завершён"
+  },
+  "checks": {
+    "ssl": "SSL/TLS-сертификат",
+    "hsts": "Заголовок HSTS",
+    "csp": "Политика безопасности контента",
+    "spf": "SPF-аутентификация",
+    "xframe": "X-Frame-Options",
+    "ports": "Открытые порты",
+    "cookies": "Безопасность Cookie",
+    "status_ok": "Безопасно",
+    "status_warn": "Внимание",
+    "status_fail": "Критично"
+  },
+  "alerts": {
+    "title": "Центр оповещений",
+    "clear_all": "Очистить всё",
+    "no_alerts": "Нет оповещений",
+    "no_alerts_sub": "Все ваши домены в безопасности",
+    "severity_critical": "КРИТИЧНО",
+    "severity_warning": "ВНИМАНИЕ"
+  },
+  "reports": {
+    "title": "PDF-отчёты",
+    "export": "Экспорт в PDF",
+    "generated": "Создан",
+    "confidential": "Конфиденциальный отчёт",
+    "score_global": "Общий балл",
+    "checks_ok": "Проверок пройдено",
+    "warnings": "Предупреждения",
+    "criticals": "Критические",
+    "recommendation": "Общая рекомендация"
+  },
+  "pricing": {
+    "title": "Просто, прозрачно, без сюрпризов",
+    "monthly": "Ежемесячно",
+    "annual": "Ежегодно",
+    "save": "−20%",
+    "most_popular": "Самый популярный",
+    "per_month": "/мес",
+    "billed_monthly": "Ежемесячная оплата",
+    "billed_annual": "Ежегодная оплата",
+    "cta_start": "Начать",
+    "cta_pro": "Начать с Pro",
+    "cta_enterprise": "Связаться с нами"
+  },
+  "auth": {
+    "login": "Войти",
+    "signup": "Зарегистрироваться",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "name": "Полное имя",
+    "cta": "Перейти в панель управления",
+    "google": "Войти через Google",
+    "demo_hint": "Демо: введите любой email"
+  },
+  "ai": {
+    "badge": "ИИ",
+    "title": "Экспертный анализ и рекомендации",
+    "loading": "Создание ИИ-анализа..."
+  },
+  "settings": {
+    "language": "Язык",
+    "language_sub": "Выберите язык отображения",
+    "save": "Сохранить",
+    "saved": "Сохранено ✓"
+  },
+  "landing": {
+    "problem_title": "Проблема",
+    "how_title": "Как это работает",
+    "testimonials_title": "Что говорят наши клиенты",
+    "cta_title": "Действительно ли ваш сайт защищён?",
+    "no_install": "Установка не требуется",
+    "results_60s": "Результаты за 60 секунд",
+    "free_trial": "14 дней бесплатно",
+    "no_commitment": "Без обязательств"
+  }
+}

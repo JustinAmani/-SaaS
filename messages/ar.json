@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "الميزات",
+    "pricing": "الأسعار",
+    "login": "تسجيل الدخول",
+    "signup": "تجربة مجانية"
+  },
+  "hero": {
+    "badge": "مراقبة في الوقت الفعلي",
+    "title_1": "احمِ شركتك",
+    "title_2": "قبل أن يفعل القراصنة",
+    "title_3": "ذلك بدلاً منك",
+    "subtitle": "يراقب CyberGuard نطاقاتك باستمرار ويكتشف الثغرات ويُنبِّهك قبل أن يستغلها مجرمو الإنترنت.",
+    "cta_primary": "فحص موقعي مجاناً",
+    "cta_secondary": "شاهد كيف يعمل",
+    "stat_sites": "المواقع المحمية",
+    "stat_uptime": "وقت التشغيل",
+    "stat_detection": "متوسط وقت الكشف",
+    "stat_satisfaction": "رضا العملاء"
+  },
+  "sidebar": {
+    "dashboard": "لوحة التحكم",
+    "new_scan": "فحص جديد",
+    "alerts": "التنبيهات",
+    "reports": "تقارير PDF",
+    "billing": "الفواتير",
+    "settings": "الإعدادات",
+    "status": "النظام نشط",
+    "logout": "تسجيل الخروج"
+  },
+  "dashboard": {
+    "title": "لوحة تحكم الأمان",
+    "subtitle": "نظرة عامة على نطاقاتك المراقبة",
+    "add_domain": "نطاق جديد",
+    "stat_domains": "النطاقات النشطة",
+    "stat_score": "متوسط النقاط",
+    "stat_critical": "حرج",
+    "stat_alerts": "التنبيهات",
+    "last_scan": "تم الفحص منذ",
+    "minutes_ago": "دقيقة",
+    "hours_ago": "ساعة"
+  },
+  "scan": {
+    "title": "فحص جديد",
+    "subtitle": "تحليل أي نطاق",
+    "placeholder": "example.com أو https://example.com",
+    "button": "فحص",
+    "scanning": "جارٍ التحليل...",
+    "step_dns": "حل DNS",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "ترويسات HTTP",
+    "step_dns_sec": "أمان DNS",
+    "step_ports": "المنافذ",
+    "step_cookies": "ملفات تعريف الارتباط",
+    "step_ai": "تحليل الذكاء الاصطناعي",
+    "complete": "اكتمل التحليل"
+  },
+  "checks": {
+    "ssl": "شهادة SSL/TLS",
+    "hsts": "ترويسة HSTS",
+    "csp": "سياسة أمان المحتوى",
+    "spf": "مصادقة البريد SPF",
+    "xframe": "خيارات X-Frame",
+    "ports": "المنافذ المكشوفة",
+    "cookies": "أمان الكوكيز",
+    "status_ok": "آمن",
+    "status_warn": "تحذير",
+    "status_fail": "حرج"
+  },
+  "alerts": {
+    "title": "مركز التنبيهات",
+    "clear_all": "مسح الكل",
+    "no_alerts": "لا توجد تنبيهات",
+    "no_alerts_sub": "جميع نطاقاتك آمنة",
+    "severity_critical": "حرج",
+    "severity_warning": "تحذير"
+  },
+  "reports": {
+    "title": "تقارير PDF",
+    "export": "تصدير PDF",
+    "generated": "تم الإنشاء في",
+    "confidential": "تقرير سري",
+    "score_global": "النقاط الإجمالية",
+    "checks_ok": "الفحوصات الناجحة",
+    "warnings": "التحذيرات",
+    "criticals": "الحرجات",
+    "recommendation": "التوصية العامة"
+  },
+  "pricing": {
+    "title": "بسيط وشفاف بدون مفاجآت",
+    "monthly": "شهري",
+    "annual": "سنوي",
+    "save": "−20%",
+    "most_popular": "الأكثر شعبية",
+    "per_month": "/شهر",
+    "billed_monthly": "يُفوتر شهرياً",
+    "billed_annual": "يُفوتر سنوياً",
+    "cta_start": "ابدأ الآن",
+    "cta_pro": "ابدأ مع برو",
+    "cta_enterprise": "تواصل معنا"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم الكامل",
+    "cta": "الوصول إلى لوحة التحكم",
+    "google": "المتابعة مع Google",
+    "demo_hint": "تجريبي: أدخل أي بريد إلكتروني"
+  },
+  "ai": {
+    "badge": "ذكاء اصطناعي",
+    "title": "تحليل خبير وتوصيات",
+    "loading": "جارٍ إنشاء تحليل الذكاء الاصطناعي..."
+  },
+  "settings": {
+    "language": "اللغة",
+    "language_sub": "اختر لغة العرض",
+    "save": "حفظ",
+    "saved": "تم الحفظ ✓"
+  },
+  "landing": {
+    "problem_title": "المشكلة",
+    "how_title": "كيف يعمل",
+    "testimonials_title": "ما يقوله عملاؤنا",
+    "cta_title": "هل موقعك آمن حقاً؟",
+    "no_install": "لا يلزم تثبيت",
+    "results_60s": "النتائج في 60 ثانية",
+    "free_trial": "14 يوم تجريبي مجاني",
+    "no_commitment": "بدون التزام"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "Funcionalidades",
+    "pricing": "Preços",
+    "login": "Entrar",
+    "signup": "Teste gratuito"
+  },
+  "hero": {
+    "badge": "Monitoramento em tempo real",
+    "title_1": "Proteja sua empresa",
+    "title_2": "antes que os hackers",
+    "title_3": "façam isso por você",
+    "subtitle": "CyberGuard monitora continuamente seus domínios, detecta vulnerabilidades e alerta você antes que os cibercriminosos as explorem.",
+    "cta_primary": "Escanear meu site gratuitamente",
+    "cta_secondary": "Ver como funciona",
+    "stat_sites": "Sites protegidos",
+    "stat_uptime": "Disponibilidade",
+    "stat_detection": "Tempo médio de detecção",
+    "stat_satisfaction": "Satisfação do cliente"
+  },
+  "sidebar": {
+    "dashboard": "Painel",
+    "new_scan": "Nova varredura",
+    "alerts": "Alertas",
+    "reports": "Relatórios PDF",
+    "billing": "Faturamento",
+    "settings": "Configurações",
+    "status": "Sistema ativo",
+    "logout": "Sair"
+  },
+  "dashboard": {
+    "title": "Painel de Segurança",
+    "subtitle": "Visão geral dos seus domínios monitorados",
+    "add_domain": "Novo domínio",
+    "stat_domains": "Domínios ativos",
+    "stat_score": "Pontuação média",
+    "stat_critical": "Críticos",
+    "stat_alerts": "Alertas",
+    "last_scan": "Verificado há",
+    "minutes_ago": "min",
+    "hours_ago": "h"
+  },
+  "scan": {
+    "title": "Nova Varredura",
+    "subtitle": "Analise qualquer domínio",
+    "placeholder": "exemplo.com ou https://exemplo.com",
+    "button": "Escanear",
+    "scanning": "Analisando...",
+    "step_dns": "Resolução DNS",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP Headers",
+    "step_dns_sec": "Segurança DNS",
+    "step_ports": "Portas",
+    "step_cookies": "Cookies",
+    "step_ai": "Análise IA",
+    "complete": "Análise completa"
+  },
+  "checks": {
+    "ssl": "Certificado SSL/TLS",
+    "hsts": "HSTS Header",
+    "csp": "Content Security Policy",
+    "spf": "Email Auth SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "Portas expostas",
+    "cookies": "Segurança Cookies",
+    "status_ok": "Seguro",
+    "status_warn": "Atenção",
+    "status_fail": "Crítico"
+  },
+  "alerts": {
+    "title": "Central de Alertas",
+    "clear_all": "Limpar tudo",
+    "no_alerts": "Sem alertas",
+    "no_alerts_sub": "Todos os seus domínios estão seguros",
+    "severity_critical": "CRÍTICO",
+    "severity_warning": "ATENÇÃO"
+  },
+  "reports": {
+    "title": "Relatórios PDF",
+    "export": "Exportar PDF",
+    "generated": "Gerado em",
+    "confidential": "Relatório confidencial",
+    "score_global": "Pontuação Global",
+    "checks_ok": "Verificações OK",
+    "warnings": "Avisos",
+    "criticals": "Críticos",
+    "recommendation": "Recomendação geral"
+  },
+  "pricing": {
+    "title": "Simples, transparente, sem surpresas",
+    "monthly": "Mensal",
+    "annual": "Anual",
+    "save": "−20%",
+    "most_popular": "Mais popular",
+    "per_month": "/mês",
+    "billed_monthly": "Cobrado mensalmente",
+    "billed_annual": "Cobrado anualmente",
+    "cta_start": "Começar",
+    "cta_pro": "Começar com Pro",
+    "cta_enterprise": "Contate-nos"
+  },
+  "auth": {
+    "login": "Entrar",
+    "signup": "Cadastrar",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome completo",
+    "cta": "Acessar painel",
+    "google": "Continuar com Google",
+    "demo_hint": "Demo: insira qualquer e-mail"
+  },
+  "ai": {
+    "badge": "IA",
+    "title": "Análise especializada e Recomendações",
+    "loading": "Gerando análise de IA..."
+  },
+  "settings": {
+    "language": "Idioma",
+    "language_sub": "Escolha seu idioma de exibição",
+    "save": "Salvar",
+    "saved": "Salvo ✓"
+  },
+  "landing": {
+    "problem_title": "O problema",
+    "how_title": "Como funciona",
+    "testimonials_title": "O que nossos clientes dizem",
+    "cta_title": "Seu site está realmente seguro?",
+    "no_install": "Nenhuma instalação necessária",
+    "results_60s": "Resultados em 60 segundos",
+    "free_trial": "14 dias de teste gratuito",
+    "no_commitment": "Sem compromisso"
+  }
+}

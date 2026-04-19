@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "features": "विशेषताएं",
+    "pricing": "मूल्य निर्धारण",
+    "login": "लॉग इन",
+    "signup": "मुफ्त परीक्षण"
+  },
+  "hero": {
+    "badge": "रियल-टाइम निगरानी",
+    "title_1": "अपने व्यवसाय की रक्षा करें",
+    "title_2": "हैकर्स से पहले",
+    "title_3": "जो यह आपके लिए करें",
+    "subtitle": "CyberGuard लगातार आपके डोमेन की निगरानी करता है, कमजोरियों का पता लगाता है और साइबर अपराधियों द्वारा उनका उपयोग करने से पहले आपको सचेत करता है।",
+    "cta_primary": "मेरी साइट को मुफ्त में स्कैन करें",
+    "cta_secondary": "यह कैसे काम करता है देखें",
+    "stat_sites": "सुरक्षित साइटें",
+    "stat_uptime": "अपटाइम",
+    "stat_detection": "औसत पहचान समय",
+    "stat_satisfaction": "ग्राहक संतुष्टि"
+  },
+  "sidebar": {
+    "dashboard": "डैशबोर्ड",
+    "new_scan": "नया स्कैन",
+    "alerts": "अलर्ट",
+    "reports": "PDF रिपोर्ट",
+    "billing": "बिलिंग",
+    "settings": "सेटिंग्स",
+    "status": "सिस्टम सक्रिय",
+    "logout": "लॉग आउट"
+  },
+  "dashboard": {
+    "title": "सुरक्षा डैशबोर्ड",
+    "subtitle": "आपके निगरानी किए गए डोमेन का अवलोकन",
+    "add_domain": "नया डोमेन",
+    "stat_domains": "सक्रिय डोमेन",
+    "stat_score": "औसत स्कोर",
+    "stat_critical": "गंभीर",
+    "stat_alerts": "अलर्ट",
+    "last_scan": "स्कैन",
+    "minutes_ago": "मिनट पहले",
+    "hours_ago": "घंटे पहले"
+  },
+  "scan": {
+    "title": "नया स्कैन",
+    "subtitle": "किसी भी डोमेन का विश्लेषण करें",
+    "placeholder": "example.com या https://example.com",
+    "button": "स्कैन करें",
+    "scanning": "विश्लेषण हो रहा है...",
+    "step_dns": "DNS रिज़ॉल्यूशन",
+    "step_ssl": "SSL/TLS",
+    "step_headers": "HTTP हेडर",
+    "step_dns_sec": "DNS सुरक्षा",
+    "step_ports": "पोर्ट",
+    "step_cookies": "कुकीज़",
+    "step_ai": "AI विश्लेषण",
+    "complete": "विश्लेषण पूर्ण"
+  },
+  "checks": {
+    "ssl": "SSL/TLS प्रमाणपत्र",
+    "hsts": "HSTS हेडर",
+    "csp": "Content Security Policy",
+    "spf": "ईमेल Auth SPF",
+    "xframe": "X-Frame-Options",
+    "ports": "एक्सपोज़्ड पोर्ट",
+    "cookies": "कुकीज़ सुरक्षा",
+    "status_ok": "सुरक्षित",
+    "status_warn": "ध्यान दें",
+    "status_fail": "गंभीर"
+  },
+  "alerts": {
+    "title": "अलर्ट केंद्र",
+    "clear_all": "सब साफ करें",
+    "no_alerts": "कोई अलर्ट नहीं",
+    "no_alerts_sub": "आपके सभी डोमेन सुरक्षित हैं",
+    "severity_critical": "गंभीर",
+    "severity_warning": "चेतावनी"
+  },
+  "reports": {
+    "title": "PDF रिपोर्ट",
+    "export": "PDF निर्यात करें",
+    "generated": "बनाया गया",
+    "confidential": "गोपनीय रिपोर्ट",
+    "score_global": "कुल स्कोर",
+    "checks_ok": "जांच OK",
+    "warnings": "चेतावनियां",
+    "criticals": "गंभीर",
+    "recommendation": "सामान्य सिफारिश"
+  },
+  "pricing": {
+    "title": "सरल, पारदर्शी, कोई आश्चर्य नहीं",
+    "monthly": "मासिक",
+    "annual": "वार्षिक",
+    "save": "−20%",
+    "most_popular": "सबसे लोकप्रिय",
+    "per_month": "/माह",
+    "billed_monthly": "मासिक बिलिंग",
+    "billed_annual": "वार्षिक बिलिंग",
+    "cta_start": "शुरू करें",
+    "cta_pro": "Pro के साथ शुरू करें",
+    "cta_enterprise": "हमसे संपर्क करें"
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "cta": "डैशबोर्ड एक्सेस करें",
+    "google": "Google से जारी रखें",
+    "demo_hint": "डेमो: कोई भी ईमेल दर्ज करें"
+  },
+  "ai": {
+    "badge": "AI",
+    "title": "विशेषज्ञ विश्लेषण और सिफारिशें",
+    "loading": "AI विश्लेषण उत्पन्न हो रहा है..."
+  },
+  "settings": {
+    "language": "भाषा",
+    "language_sub": "अपनी प्रदर्शन भाषा चुनें",
+    "save": "सहेजें",
+    "saved": "सहेजा गया ✓"
+  },
+  "landing": {
+    "problem_title": "समस्या",
+    "how_title": "यह कैसे काम करता है",
+    "testimonials_title": "हमारे ग्राहक क्या कहते हैं",
+    "cta_title": "क्या आपकी साइट वाकई सुरक्षित है?",
+    "no_install": "कोई इंस्टॉलेशन आवश्यक नहीं",
+    "results_60s": "60 सेकंड में परिणाम",
+    "free_trial": "14 दिन मुफ्त परीक्षण",
+    "no_commitment": "कोई प्रतिबद्धता नहीं"
+  }
+}
