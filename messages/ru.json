@@ -52,7 +52,7 @@
     "step_dns_sec": "Безопасность DNS",
     "step_ports": "Порты",
     "step_cookies": "Cookie",
-    "step_ai": "ИИ-анализ",
+    "step_analysis": "Анализ",
     "complete": "Анализ завершён"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Войти через Google",
     "demo_hint": "Демо: введите любой email"
   },
-  "ai": {
-    "badge": "ИИ",
-    "title": "Экспертный анализ и рекомендации",
-    "loading": "Создание ИИ-анализа..."
+  "analysis": {
+    "badge": "Эксперт",
+    "title": "Экспертный анализ и рекомендации"
   },
   "settings": {
     "language": "Язык",

@@ -52,7 +52,7 @@
     "step_dns_sec": "DNS सुरक्षा",
     "step_ports": "पोर्ट",
     "step_cookies": "कुकीज़",
-    "step_ai": "AI विश्लेषण",
+    "step_analysis": "विश्लेषण",
     "complete": "विश्लेषण पूर्ण"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Google से जारी रखें",
     "demo_hint": "डेमो: कोई भी ईमेल दर्ज करें"
   },
-  "ai": {
-    "badge": "AI",
-    "title": "विशेषज्ञ विश्लेषण और सिफारिशें",
-    "loading": "AI विश्लेषण उत्पन्न हो रहा है..."
+  "analysis": {
+    "badge": "विशेषज्ञ",
+    "title": "विशेषज्ञ विश्लेषण और सिफारिशें"
   },
   "settings": {
     "language": "भाषा",

@@ -52,7 +52,7 @@
     "step_dns_sec": "Seguridad DNS",
     "step_ports": "Puertos",
     "step_cookies": "Cookies",
-    "step_ai": "Análisis IA",
+    "step_analysis": "Análisis",
     "complete": "Análisis completo"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Continuar con Google",
     "demo_hint": "Demo: introduce cualquier email"
   },
-  "ai": {
-    "badge": "IA",
-    "title": "Análisis experto y Recomendaciones",
-    "loading": "Generando análisis de IA..."
+  "analysis": {
+    "badge": "Experto",
+    "title": "Análisis experto y Recomendaciones"
   },
   "settings": {
     "language": "Idioma",

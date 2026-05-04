@@ -1,12 +1,13 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
-import { ScanLine, CheckCircle, AlertTriangle, XCircle, Loader2, Sparkles } from "lucide-react";
+import { ScanLine, CheckCircle, AlertTriangle, XCircle, Loader2, ShieldCheck } from "lucide-react";
+import { generateAnalysis, type CheckResult } from "@/lib/recommendations";
 
-const SCAN_STEPS = ["step_dns", "step_ssl", "step_headers", "step_dns_sec", "step_ports", "step_cookies", "step_ai"] as const;
+const SCAN_STEPS = ["step_dns", "step_ssl", "step_headers", "step_dns_sec", "step_ports", "step_cookies", "step_analysis"] as const;
 
-const MOCK_RESULTS = [
+const MOCK_RESULTS: CheckResult[] = [
   { key: "ssl", status: "ok", detail: "Valid • expires in 284 days • TLS 1.3" },
   { key: "hsts", status: "ok", detail: "max-age=31536000; includeSubDomains" },
   { key: "csp", status: "warn", detail: "Policy too permissive — unsafe-inline detected" },
@@ -18,18 +19,19 @@ const MOCK_RESULTS = [
 
 export default function ScanPage() {
   const t = useTranslations();
+  const locale = useLocale();
   const [domain, setDomain] = useState("");
   const [scanning, setScanning] = useState(false);
   const [currentStep, setCurrentStep] = useState(-1);
   const [done, setDone] = useState(false);
-  const [aiText, setAiText] = useState("");
+  const [analysisText, setAnalysisText] = useState("");
 
   const handleScan = async () => {
     if (!domain.trim()) return;
     setScanning(true);
     setDone(false);
     setCurrentStep(0);
-    setAiText("");
+    setAnalysisText("");
 
     for (let i = 0; i < SCAN_STEPS.length; i++) {
       setCurrentStep(i);
@@ -38,9 +40,7 @@ export default function ScanPage() {
 
     setDone(true);
     setScanning(false);
-    setAiText(
-      "Le domaine présente un niveau de sécurité satisfaisant (score 87/100). Les points forts incluent un certificat SSL valide et une configuration HSTS exemplaire. Deux points d'attention : la Content Security Policy devrait être renforcée en supprimant la directive unsafe-inline, et le port 8080 non nécessaire devrait être fermé. Ces corrections simples permettraient d'atteindre un score supérieur à 95/100."
-    );
+    setAnalysisText(generateAnalysis(domain, MOCK_RESULTS, locale));
   };
 
   const okCount = MOCK_RESULTS.filter((r) => r.status === "ok").length;
@@ -165,16 +165,16 @@ export default function ScanPage() {
             ))}
           </div>
 
-          {/* AI Analysis */}
-          <div className="p-6 rounded-2xl border border-violet-500/20 bg-violet-500/5">
+          {/* Expert Analysis */}
+          <div className="p-6 rounded-2xl border border-emerald-500/20 bg-emerald-500/5">
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-6 h-6 rounded-lg bg-gradient-to-br from-violet-500 to-purple-500 flex items-center justify-center">
-                <Sparkles size={12} className="text-white" />
+              <div className="w-6 h-6 rounded-lg bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center">
+                <ShieldCheck size={12} className="text-white" />
               </div>
-              <span className="text-xs font-bold text-violet-400 uppercase tracking-wider">{t("ai.badge")}</span>
-              <span className="text-sm font-semibold text-white">{t("ai.title")}</span>
+              <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider">{t("analysis.badge")}</span>
+              <span className="text-sm font-semibold text-white">{t("analysis.title")}</span>
             </div>
-            <p className="text-sm text-slate-300 leading-relaxed">{aiText}</p>
+            <p className="text-sm text-slate-300 leading-relaxed">{analysisText}</p>
           </div>
         </>
       )}

@@ -52,7 +52,7 @@
     "step_dns_sec": "DNS-Sicherheit",
     "step_ports": "Ports",
     "step_cookies": "Cookies",
-    "step_ai": "KI-Analyse",
+    "step_analysis": "Analyse",
     "complete": "Analyse abgeschlossen"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Mit Google fortfahren",
     "demo_hint": "Demo: Beliebige E-Mail eingeben"
   },
-  "ai": {
-    "badge": "KI",
-    "title": "Expertenanalyse & Empfehlungen",
-    "loading": "KI-Analyse wird erstellt..."
+  "analysis": {
+    "badge": "Experte",
+    "title": "Expertenanalyse & Empfehlungen"
   },
   "settings": {
     "language": "Sprache",

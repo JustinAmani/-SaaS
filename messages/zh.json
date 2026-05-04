@@ -52,7 +52,7 @@
     "step_dns_sec": "DNS安全",
     "step_ports": "端口",
     "step_cookies": "Cookies",
-    "step_ai": "AI分析",
+    "step_analysis": "分析",
     "complete": "分析完成"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "使用Google继续",
     "demo_hint": "演示：输入任意邮箱"
   },
-  "ai": {
-    "badge": "AI",
-    "title": "专家分析与建议",
-    "loading": "正在生成AI分析..."
+  "analysis": {
+    "badge": "专家",
+    "title": "专家分析与建议"
   },
   "settings": {
     "language": "语言",

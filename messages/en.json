@@ -52,7 +52,7 @@
     "step_dns_sec": "DNS Security",
     "step_ports": "Ports",
     "step_cookies": "Cookies",
-    "step_ai": "AI Analysis",
+    "step_analysis": "Analysis",
     "complete": "Analysis complete"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Continue with Google",
     "demo_hint": "Demo: enter any email"
   },
-  "ai": {
-    "badge": "AI",
-    "title": "Expert Analysis & Recommendations",
-    "loading": "Generating AI analysis..."
+  "analysis": {
+    "badge": "Expert",
+    "title": "Expert Analysis & Recommendations"
   },
   "settings": {
     "language": "Language",

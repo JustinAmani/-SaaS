@@ -52,7 +52,7 @@
     "step_dns_sec": "DNSセキュリティ",
     "step_ports": "ポート",
     "step_cookies": "クッキー",
-    "step_ai": "AI分析",
+    "step_analysis": "分析",
     "complete": "分析完了"
   },
   "checks": {
@@ -109,10 +109,9 @@
     "google": "Googleで続ける",
     "demo_hint": "デモ：任意のメールを入力"
   },
-  "ai": {
-    "badge": "AI",
-    "title": "専門家分析と推奨事項",
-    "loading": "AI分析を生成中..."
+  "analysis": {
+    "badge": "専門家",
+    "title": "専門家分析と推奨事項"
   },
   "settings": {
     "language": "言語",
